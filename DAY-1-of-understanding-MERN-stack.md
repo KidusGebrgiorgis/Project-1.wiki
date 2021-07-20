@@ -1,0 +1,4 @@
+Welcome to the Project-1 wiki!
+
+After following the first online course I got a better understanding of npm and the different functionalities that come with it. 
+Package-lock.json allows for better management of dependencies ensuring that the right versions are ran rather then an updated or depreciated version. Also understanding how to manage dependencies from global(using -g), dev-dependencies(using --save-dev), and local. I also learned about scripting within the npm project. Using package.json we can run tests, create our custom commands, and run nodemon allowing for constant updates of the program in real time. There were also other commands that can be run with npm such as outdated, and audit which can be used to debug/ find issues within the project pertaining to packages.
