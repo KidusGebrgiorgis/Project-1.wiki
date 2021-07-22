@@ -1,0 +1,3 @@
+Working with node.js and building a chat application. 
+
+While building the chat application I developed a deeper understanding of client and server side functions. Understanding how to utilize static files such as HTML in conjunction with java-script in order to create an application that is interactive and responsive. Learning how to utilize get calls, and post calls. One is used to send information while the other is used to receive it. While on the client side using j-query and events to create a more responsive front end. creating custom functions to get, add, and update information. Also working with ids and document ready functions. These were used to receive information from the client and post to the back-end and insert HTML on the front end.
