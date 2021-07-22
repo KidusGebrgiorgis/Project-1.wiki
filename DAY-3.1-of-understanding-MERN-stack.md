@@ -1,0 +1,3 @@
+Using socket.io and building custom functionalities
+
+Today was used to put into practice the the things learned from day 2 creating a new functionality like message. Also understanding socket.io and how to connect it to HTTP and the app. Socket.io allows for "push notification" or in other words sending/emitting a signal that an update was made when posting. It then looks for that signal and responds with an action to that event. This allowed the chat application to update information without refreshing the page
