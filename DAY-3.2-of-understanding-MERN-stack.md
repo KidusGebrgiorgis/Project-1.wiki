@@ -1,0 +1,3 @@
+Using MongoDB
+
+Worked on implementing MongoDB into the application using mongoose as the middle-ware to the cluster(using mongoose.connect(MongoDB URL,{} callback)). To do so I created models in order to organize how the data will be injected into the database while also defining which database it will enter (using the function call .mongoose(database name, schema)). Then creating a new instance of the model in post to add data to the database by saving it(using the function call .save((error), callback)). Also learning how to grab that data and display it(using the function call .find({},callback)) leaving an empty object to indicate getting the full data set.  
