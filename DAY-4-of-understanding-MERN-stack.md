@@ -1,3 +1,3 @@
 Understanding express
 
-Using express I learned to refactor code and different methods to incorporate to add different functionality. Using next() multiple callbacks can be used within one application, the drawback however is that only one response can be used. Also using route we are able to have multiple applications such as get, put, post, and delete within one call(known as route chaining). Also developing a better understanding of routing and dealing with static files.
+Using express I learned to refactor code and different methods to incorporate different functionality. Using next() multiple callbacks can be used within one application, the drawback however is that only one response can be used. Also using route we are able to have multiple applications such as get, put, post, and delete within one call(known as route chaining). Also developing a better understanding of routing and dealing with static files.
